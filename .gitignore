@@ -1,0 +1,13 @@
+**/.browser/
+**/.metadata/
+**/outgoing/
+**/VideoDemo/
+**/.settings/
+**/.pdm/
+**/.uceditor/
+**/GNU ARM v12.2.1 - Default/
+
+**.cproject
+**.project
+**.projectlinkstore
+**.html
