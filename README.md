@@ -1,5 +1,5 @@
-# [FPT Software - HUST] Intership 2025.1
-Dự án cuối khóa thực tập có đề tài **"Smart Door Lock"** tập trung vào: 
+# [FPT Software - HUST] IoT - Automotive Intership 2025.1
+- Dự án cuối khóa thực tập có đề tài **"Smart Door Lock"** tập trung vào:
     - Phát triển firmware trên Platform EFG32MG12 thông qua eclipse IDE *Simplicity Studio V5* (Sillicon Labs)
     - Sử dụng giao thức truyền thông **Zigbee** trong môi trường mạng LAN/Ethernet để truyền nhận các bản tin 
     - Ứng dụng vào phát triển hệ thống cửa tự động sử dụng cảm biến vân tay ZW111 để khóa mở cửa
