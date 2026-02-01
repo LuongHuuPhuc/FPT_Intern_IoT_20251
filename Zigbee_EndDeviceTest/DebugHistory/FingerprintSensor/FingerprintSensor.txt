@@ -1,0 +1,7 @@
+# CẢM BIẾN VÂN TAY
+- BUG 1: RX không nhận đủ byte và báo lỗi timeout 
+	-> Da fix duoc nho bo khoang gap giua 2 lan transaction thanh 1 lan va sau do moi parse payload (do UART la stream)
+
+- BUG 2: Logic trong FSM khiến chương trình liên tục DONE, bấm nút không được -> Thay đổi lại ....
+- BUG 3: ZCL bị lỗi, không thể enable attribute report status từ Coordinator nên cần dùng API khác để nhận Notify từ End Device
+	-> Dung API 
