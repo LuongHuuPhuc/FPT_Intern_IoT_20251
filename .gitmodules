@@ -1,0 +1,3 @@
+[submodule "Zigbee_EndDeviceTest/ZW111_lib"]
+	path = Zigbee_EndDeviceTest/ZW111_lib
+	url = https://github.com/LuongHuuPhuc/ZW111_Fingerprint_Driver
